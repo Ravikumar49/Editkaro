@@ -1,220 +1,176 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Editkaro</title>
-    <link rel="stylesheet" href="style.css" />
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Editkaro.in — Professional social media marketing and video editing agency. Short form, long form, gaming, football edits and more." />
+  <title>Editkaro.in — We Edit. You Grow.</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="home.css" />
 </head>
 <body>
-    <nav class="navbar">
-        <div class="logo">Edit<span>karo</span>.in</div>
-        <ul>
-            <li><a href="#work">Work</a></li>
-            <li><a href="#contact">Contact</a></li>
-        </ul>
-    </nav>
-    
-    <section class="hero">
-        <h1>We Edit.<span>You Grow.</span></h1>
-        <p>Social media marketing & video editing agency</p>
-    </section>
 
-    <section class="portfolio" id="work">
-    <div class="filters">
-      <button class="filter-btn active" data-filter="all">All</button>
-      <button class="filter-btn" data-filter="short-form">Short Form</button>
-      <button class="filter-btn" data-filter="long-form">Long Form</button>
-      <button class="filter-btn" data-filter="gaming">Gaming</button>
-      <button class="filter-btn" data-filter="football">Football</button>
-      <button class="filter-btn" data-filter="ecommerce">eCommerce Ads</button>
-      <button class="filter-btn" data-filter="documentary">Documentary</button>
-      <button class="filter-btn" data-filter="color-grading">Color Grading</button>
-      <button class="filter-btn" data-filter="anime">Anime</button>
-      <button class="filter-btn" data-filter="ads">Ads</button>
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <a href="index.html" class="logo">Edit<span>karo</span>.in</a>
+    <ul class="nav-links">
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="portfolio.html">Portfolio</a></li>
+      <li><a href="about.html">About Us</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger">☰</button>
+  </nav>
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="index.html">Home</a>
+    <a href="portfolio.html">Portfolio</a>
+    <a href="about.html">About Us</a>
+    <a href="contact.html">Contact</a>
+  </div>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-text">
+      <div class="hero-tag">🎬 Social Media & Video Editing Agency</div>
+      <h1>We Edit.<br/><span>You Grow.</span></h1>
+      <p>Editkaro.in crafts high-impact video content that stops the scroll, builds your brand, and drives real results — across every platform.</p>
+      <div class="hero-cta">
+        <a href="portfolio.html" class="btn-primary">View Our Work</a>
+        <a href="contact.html" class="btn-outline">Get In Touch</a>
+      </div>
     </div>
-
-    <!-- VIDEO GRID -->
-    <!-- Short Form -->
-      <div class="video-card" data-category="short-form" data-video="7QLzzSml07Y">
-        <img class="thumbnail" src="https://img.youtube.com/vi/dQw4w9WgXcQ/hqdefault.jpg" alt="Short Form Video" />
-        <div class="overlay">
-          <div class="play-btn">▶</div>
-          <span class="overlay-title">Short Form Edit</span>
-        </div>
-        <div class="card-info">
-          <h3>Instagram Reel — Brand Promo</h3>
-          <span class="card-tag">Short Form</span>
+    <div class="hero-visual">
+      <div class="hero-card">
+        <div class="hero-card-icon">🎞️</div>
+        <div>
+          <div class="hero-card-title">Videos Delivered</div>
+          <div class="hero-card-num">500+</div>
         </div>
       </div>
-
-      <!-- Short Form -->
-      <div class="video-card" data-category="short-form" data-video="7QLzzSml07Y">
-        <img class="thumbnail" src="https://img.youtube.com/vi/dQw4w9WgXcQ/hqdefault.jpg" alt="Short Form Video" />
-        <div class="overlay">
-          <div class="play-btn">▶</div>
-          <span class="overlay-title">Short Form Edit</span>
-        </div>
-        <div class="card-info">
-          <h3>YouTube Shorts — Product Launch</h3>
-          <span class="card-tag">Short Form</span>
+      <div class="hero-card">
+        <div class="hero-card-icon">🌍</div>
+        <div>
+          <div class="hero-card-title">Happy Clients</div>
+          <div class="hero-card-num">120+</div>
         </div>
       </div>
-
-      <!-- Long Form -->
-      <div class="video-card" data-category="long-form" data-video="7QLzzSml07Y">
-        <img class="thumbnail" src="https://img.youtube.com/vi/dQw4w9WgXcQ/hqdefault.jpg" alt="Long Form Video" />
-        <div class="overlay">
-          <div class="play-btn">▶</div>
-          <span class="overlay-title">Long Form Edit</span>
-        </div>
-        <div class="card-info">
-          <h3>YouTube Video — Full Documentary</h3>
-          <span class="card-tag">Long Form</span>
-        </div>
-      </div>
-
-      <!-- Gaming -->
-      <div class="video-card" data-category="gaming" data-video="7QLzzSml07Y">
-        <img class="thumbnail" src="https://img.youtube.com/vi/dQw4w9WgXcQ/hqdefault.jpg" alt="Gaming Video" />
-        <div class="overlay">
-          <div class="play-btn">▶</div>
-          <span class="overlay-title">Gaming Edit</span>
-        </div>
-        <div class="card-info">
-          <h3>Montage — FPS Highlights</h3>
-          <span class="card-tag">Gaming</span>
-        </div>
-      </div>
-
-      <!-- Gaming -->
-      <div class="video-card" data-category="gaming" data-video="7QLzzSml07Y">
-        <img class="thumbnail" src="https://img.youtube.com/vi/dQw4w9WgXcQ/hqdefault.jpg" alt="Gaming Video" />
-        <div class="overlay">
-          <div class="play-btn">▶</div>
-          <span class="overlay-title">Gaming Edit</span>
-        </div>
-        <div class="card-info">
-          <h3>Cinematic — Open World Gameplay</h3>
-          <span class="card-tag">Gaming</span>
-        </div>
-      </div>
-
-      <!-- Football -->
-      <div class="video-card" data-category="football" data-video="7QLzzSml07Y">
-        <img class="thumbnail" src="https://img.youtube.com/vi/dQw4w9WgXcQ/hqdefault.jpg" alt="Football Edit" />
-        <div class="overlay">
-          <div class="play-btn">▶</div>
-          <span class="overlay-title">Football Edit</span>
-        </div>
-        <div class="card-info">
-          <h3>Player Highlight Reel — CR7</h3>
-          <span class="card-tag">Football</span>
-        </div>
-      </div>
-
-      <!-- eCommerce -->
-      <div class="video-card" data-category="ecommerce" data-video="7QLzzSml07Y">
-        <img class="thumbnail" src="https://img.youtube.com/vi/dQw4w9WgXcQ/hqdefault.jpg" alt="eCommerce Ad" />
-        <div class="overlay">
-          <div class="play-btn">▶</div>
-          <span class="overlay-title">eCommerce Ad</span>
-        </div>
-        <div class="card-info">
-          <h3>Product Ad — Fashion Brand</h3>
-          <span class="card-tag">eCommerce</span>
-        </div>
-      </div>
-
-      <!-- Documentary -->
-      <div class="video-card" data-category="documentary" data-video="7QLzzSml07Y">
-        <img class="thumbnail" src="https://img.youtube.com/vi/dQw4w9WgXcQ/hqdefault.jpg" alt="Documentary" />
-        <div class="overlay">
-          <div class="play-btn">▶</div>
-          <span class="overlay-title">Documentary</span>
-        </div>
-        <div class="card-info">
-          <h3>Mini Doc — Street Food India</h3>
-          <span class="card-tag">Documentary</span>
-        </div>
-      </div>
-
-      <!-- Color Grading -->
-      <div class="video-card" data-category="color-grading" data-video="7QLzzSml07Y">
-        <img class="thumbnail" src="https://img.youtube.com/vi/dQw4w9WgXcQ/hqdefault.jpg" alt="Color Grading" />
-        <div class="overlay">
-          <div class="play-btn">▶</div>
-          <span class="overlay-title">Color Grading</span>
-        </div>
-        <div class="card-info">
-          <h3>Cinematic Grade — Travel Vlog</h3>
-          <span class="card-tag">Color Grading</span>
-        </div>
-      </div>
-
-      <!-- Anime -->
-      <div class="video-card" data-category="anime" data-video="7QLzzSml07Y">
-        <img class="thumbnail" src="https://img.youtube.com/vi/dQw4w9WgXcQ/hqdefault.jpg" alt="Anime Edit" />
-        <div class="overlay">
-          <div class="play-btn">▶</div>
-          <span class="overlay-title">Anime Edit</span>
-        </div>
-        <div class="card-info">
-          <h3>AMV — Attack on Titan</h3>
-          <span class="card-tag">Anime</span>
-        </div>
-      </div>
-
-      <!-- Ads -->
-      <div class="video-card" data-category="ads" data-video="7QLzzSml07Y">
-        <img class="thumbnail" src="https://img.youtube.com/vi/dQw4w9WgXcQ/hqdefault.jpg" alt="Ad" />
-        <div class="overlay">
-          <div class="play-btn">▶</div>
-          <span class="overlay-title">Ad Edit</span>
-        </div>
-        <div class="card-info">
-          <h3>30s Ad — Startup Launch</h3>
-          <span class="card-tag">Ads</span>
-        </div>
-      </div>
-
-      <!-- Long Form -->
-      <div class="video-card" data-category="long-form" data-video="7QLzzSml07Y">
-        <img class="thumbnail" src="https://img.youtube.com/vi/dQw4w9WgXcQ/hqdefault.jpg" alt="Long Form" />
-        <div class="overlay">
-          <div class="play-btn">▶</div>
-          <span class="overlay-title">Long Form Edit</span>
-        </div>
-        <div class="card-info">
-          <h3>Podcast Edit — Interview Series</h3>
-          <span class="card-tag">Long Form</span>
-        </div>
-      </div>
-    </section>
-
-    <section class="contact" id="contact">
-        <h2>Let's Work Together</h2>
-        <p>📧 contact@editkaro.in</p>
-        <p>📸 @editkaro.in</p>
-    </section>
-
-    <!-- LIGHTBOX -->
-    <div class="lightbox" id="lightbox">
-      <div class="lightbox-overlay" id="lightboxOverlay"></div>
-      <div class="lightbox-content">
-        <button class="lightbox-close" id="lightboxClose">✕</button>
-        <div class="video-wrapper">
-          <iframe
-            id="lightboxIframe"
-            src=""
-            frameborder="0"
-            allow="autoplay; fullscreen"
-            allowfullscreen>
-          </iframe>
+      <div class="hero-card">
+        <div class="hero-card-icon">📈</div>
+        <div>
+          <div class="hero-card-title">Views Generated</div>
+          <div class="hero-card-num">50M+</div>
         </div>
       </div>
     </div>
+  </section>
 
-    <script src="script.js"></script>
+  <!-- SERVICES -->
+  <section class="services" id="services">
+    <div class="section-label">What We Do</div>
+    <h2 class="section-title">Services We Offer</h2>
+    <p class="section-sub">From quick reels to full documentaries — we handle every format, every platform.</p>
+    <div class="services-grid">
+      <div class="service-card">
+        <div class="service-icon">⚡</div>
+        <h3>Short Form Videos</h3>
+        <p>Reels, Shorts, and TikToks optimised for maximum reach and engagement.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">🎬</div>
+        <h3>Long Form Videos</h3>
+        <p>YouTube videos, podcasts, and interviews edited to keep viewers watching.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">🎮</div>
+        <h3>Gaming Videos</h3>
+        <p>High-energy montages, highlights and cinematic gaming edits.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">⚽</div>
+        <h3>Football Edits</h3>
+        <p>Player highlights and match reels with cinematic transitions and effects.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">🛒</div>
+        <h3>eCommerce Ads</h3>
+        <p>Product videos and ads designed to convert browsers into buyers.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">🎨</div>
+        <h3>Color Grading</h3>
+        <p>Professional color correction and cinematic grading for any footage.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">🎌</div>
+        <h3>Anime Videos</h3>
+        <p>AMVs and anime-style edits with dynamic pacing and effects.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">📹</div>
+        <h3>Documentary Style</h3>
+        <p>Storytelling-focused edits that connect emotionally with your audience.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY US -->
+  <section class="why-us">
+    <div class="section-label">Why Editkaro</div>
+    <h2 class="section-title">Why Brands Choose Us</h2>
+    <div class="why-grid">
+      <div class="why-card">
+        <div class="why-icon">⚡</div>
+        <h3>Fast Turnaround</h3>
+        <p>Most projects delivered within 24–48 hours without compromising quality.</p>
+      </div>
+      <div class="why-card">
+        <div class="why-icon">💰</div>
+        <h3>Affordable Pricing</h3>
+        <p>Premium quality editing at prices that work for creators and businesses alike.</p>
+      </div>
+      <div class="why-card">
+        <div class="why-icon">🎯</div>
+        <h3>Platform Optimised</h3>
+        <p>Every video is tailored specifically for the platform it will live on.</p>
+      </div>
+      <div class="why-card">
+        <div class="why-icon">🔄</div>
+        <h3>Unlimited Revisions</h3>
+        <p>We keep refining until you're 100% happy with the final output.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- EMAIL COLLECTOR -->
+  <section class="email-section" id="subscribe">
+    <div class="email-inner">
+      <div class="section-label" style="color: rgba(255,255,255,0.6)">Stay Updated</div>
+      <h2>Get Editing Tips & Offers<br/>Straight to Your Inbox</h2>
+      <p>Join 2,000+ creators who get our weekly tips, case studies, and exclusive deals.</p>
+      <form class="email-form" id="emailForm">
+        <input
+          type="email"
+          id="emailInput"
+          placeholder="Enter your email address"
+          required
+        />
+        <button type="submit" class="btn-primary">Subscribe</button>
+      </form>
+      <div class="form-message" id="emailMessage"></div>
+      <p class="email-note">No spam. Unsubscribe anytime.</p>
+    </div>
+  </section>
+
+  <!-- CTA STRIP -->
+  <section class="cta-strip">
+    <h2>Ready to level up your content?</h2>
+    <a href="portfolio.html" class="btn-primary">See Our Portfolio</a>
+    <a href="contact.html" class="btn-outline">Work With Us</a>
+  </section>
+
+  <script src="script.js"></script>
+  <script src="home.js"></script>
 </body>
 </html>

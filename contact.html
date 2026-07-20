@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Contact Editkaro.in — Get in touch for video editing and social media marketing services." />
+  <title>Contact Us — Editkaro.in</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="home.css" />
+  <link rel="stylesheet" href="contact.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <a href="index.html" class="logo">Edit<span>karo</span>.in</a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="portfolio.html">Portfolio</a></li>
+      <li><a href="about.html">About Us</a></li>
+      <li><a href="contact.html" class="active">Contact</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger">☰</button>
+  </nav>
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="index.html">Home</a>
+    <a href="portfolio.html">Portfolio</a>
+    <a href="about.html">About Us</a>
+    <a href="contact.html">Contact</a>
+  </div>
+
+  <!-- PAGE HERO -->
+  <section class="page-hero">
+    <div class="section-label">Get In Touch</div>
+    <h1>Let's Create Something<br/><span>Great Together</span></h1>
+    <p>Have a project in mind? Fill out the form and we'll get back to you within 24 hours.</p>
+  </section>
+
+  <!-- CONTACT SECTION -->
+  <section class="contact-section">
+    <div class="contact-inner">
+
+      <!-- Info Side -->
+      <div class="contact-info">
+        <h2>Reach Us Directly</h2>
+        <p>Prefer to reach out directly? Here's where you can find us.</p>
+
+        <div class="info-items">
+          <div class="info-item">
+            <div class="info-icon">📧</div>
+            <div>
+              <div class="info-label">Email</div>
+              <div class="info-value">contact@editkaro.in</div>
+            </div>
+          </div>
+          <div class="info-item">
+            <div class="info-icon">📸</div>
+            <div>
+              <div class="info-label">Instagram</div>
+              <div class="info-value">@editkaro.in</div>
+            </div>
+          </div>
+          <div class="info-item">
+            <div class="info-icon">💼</div>
+            <div>
+              <div class="info-label">LinkedIn</div>
+              <div class="info-value">Editkaro.in</div>
+            </div>
+          </div>
+          <div class="info-item">
+            <div class="info-icon">⏱️</div>
+            <div>
+              <div class="info-label">Response Time</div>
+              <div class="info-value">Within 24 hours</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="availability">
+          <div class="avail-dot"></div>
+          <span>Currently accepting new projects</span>
+        </div>
+      </div>
+
+      <!-- Form Side -->
+      <div class="contact-form-wrap">
+        <form class="contact-form" id="contactForm">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name">Full Name *</label>
+              <input type="text" id="name" placeholder="Arjun Sharma" required />
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address *</label>
+              <input type="email" id="email" placeholder="arjun@example.com" required />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" placeholder="+91 98765 43210" />
+          </div>
+          <div class="form-group">
+            <label for="service">Service Interested In</label>
+            <select id="service">
+              <option value="" disabled selected>Select a service</option>
+              <option value="short-form">Short Form Videos</option>
+              <option value="long-form">Long Form Videos</option>
+              <option value="gaming">Gaming Videos</option>
+              <option value="football">Football Edits</option>
+              <option value="ecommerce">eCommerce Ads</option>
+              <option value="documentary">Documentary Style</option>
+              <option value="color-grading">Color Grading</option>
+              <option value="anime">Anime Videos</option>
+              <option value="ads">Ads</option>
+              <option value="other">Other</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="message">Your Message *</label>
+            <textarea id="message" rows="5" placeholder="Tell us about your project..." required></textarea>
+          </div>
+          <button type="submit" class="btn-primary submit-btn" id="submitBtn">
+            Send Message →
+          </button>
+          <div class="form-message" id="formMessage"></div>
+        </form>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="faq-section">
+    <div class="section-label">Common Questions</div>
+    <h2 class="section-title">FAQs</h2>
+    <div class="faq-list">
+      <div class="faq-item">
+        <button class="faq-question" onclick="toggleFaq(this)">
+          How long does an edit take? <span>+</span>
+        </button>
+        <div class="faq-answer">
+          Most short form edits are delivered within 24 hours. Long form videos typically take 2–3 days depending on length and complexity.
+        </div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question" onclick="toggleFaq(this)">
+          What do I need to send you? <span>+</span>
+        </button>
+        <div class="faq-answer">
+          Just your raw footage, any reference videos you like, and a brief description of the style and mood you're going for. We handle the rest.
+        </div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question" onclick="toggleFaq(this)">
+          Do you offer revisions? <span>+</span>
+        </button>
+        <div class="faq-answer">
+          Yes — we offer unlimited revisions until you're completely happy with the result. Your satisfaction is our priority.
+        </div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question" onclick="toggleFaq(this)">
+          How do I pay? <span>+</span>
+        </button>
+        <div class="faq-answer">
+          We accept UPI, bank transfer, and PayPal for international clients. Payment details are shared once the project scope is confirmed.
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <script src="contact.js"></script>
+  <script>
+    document.getElementById('hamburger').addEventListener('click', () => {
+      document.getElementById('mobileMenu').classList.toggle('open');
+    });
+    function toggleFaq(btn) {
+      const answer = btn.nextElementSibling;
+      const icon = btn.querySelector('span');
+      const isOpen = answer.classList.contains('open');
+      document.querySelectorAll('.faq-answer').forEach(a => a.classList.remove('open'));
+      document.querySelectorAll('.faq-question span').forEach(s => s.textContent = '+');
+      if (!isOpen) {
+        answer.classList.add('open');
+        icon.textContent = '−';
+      }
+    }
+  </script>
+
+</body>
+</html>
